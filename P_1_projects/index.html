@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Color change_project</title>
+    <style>
+        *{
+            padding: 0;
+            margin: 0;
+            font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+        }
+        #nav{
+            height: 75px;
+            display: flex;
+            justify-content: space-around;
+            align-items: center;
+            padding: 0 300px 0 300px;
+            padding-bottom: 60px;
+
+        }
+        .na{
+            height:60%;
+            width: 40%;
+            background-color: bisque;
+            
+        }
+        a{
+            text-decoration: none;
+            color: black;
+        }
+        .canvas{
+        display: flex;
+        justify-content: center;
+        gap: 20px;
+        flex-wrap: wrap;
+        }
+
+        .button{
+            display: inline-block;
+            height: 300px;
+            width: 300px;
+            /* border: 1px solid black; */
+            border-radius: 30%;
+            box-shadow: 0px 4px 10px rgba(0,0,0,0.3);
+            transition: all;
+            padding: 20px;
+        }
+        .button:hover{
+            transform: scale(0.9,0.9);
+            transform: rotate(30deg);
+            box-shadow: 0px 10px 20px rgb(20, 20, 112);
+
+        }
+        #grey{
+            background-color: grey;
+        }
+        #white{
+            background-color:white;
+        }
+        #blue{
+            background-color:blue;
+        }
+        #yellow{
+            background-color: yellow;
+        }
+
+    </style>
+</head>
+<body>
+    <nav id="nav">
+        <button class="na"><a href="">Home</a></button>
+        <button class="na"><a target="_blank" href="https://www.youtube.com/watch?v=EGqHVjU-fas&list=PLu71SKxNbfoBuX3f4EOACle2y-tRC5Q37&index=35">
+            youtube channel
+        </a></button>
+    </nav>
+    <center><h1>Color scheme Switcher</h1></center>
+    <div class="canvas">
+        <span class="button" id="grey"></span>
+        <span class="button" id="white"></span>
+        <span class="button" id="blue"></span>
+        <span class="button" id="yellow"></span>
+        <h2>
+            Try Clicking on one of the colors Above
+            <span>to change the backhround color of this page</span>
+        </h2>
+    </div>
+    
+    <script src="proj.js"></script>
+    
+</body>
+</html>
